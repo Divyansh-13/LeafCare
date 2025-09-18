@@ -37,14 +37,20 @@ cd LeafCare
 #### 2. Setup and Run the Frontend
 
 ```bash
-cd frontend  # Enter the frontend directory if exists, else skip this step
+cd frontend  
 npm install
 npm run dev
 ```
-
 By default, this will start the frontend server, usually at [http://localhost:3000](http://localhost:3000).
 
-#### 3. Setup and Run the Backend
+#### 3. Setup and Run the Mail Service
+
+```bash
+cd backend
+node server.js
+```
+
+#### 4. Setup and Run the Backend
 
 In a new terminal window:
 
