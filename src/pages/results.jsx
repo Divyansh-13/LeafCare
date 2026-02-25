@@ -39,7 +39,8 @@ const Results = () => {
       setResult(null); 
       setAnalyzing(true); 
 
-      const response = await axios.post("http://127.0.0.1:5000/result", formData, {
+      const apiUrl = import.meta.env.VITE_PYTHON_API_URL || 'http://localhost:5000';
+      const response = await axios.post(`${apiUrl}/result`, formData, {
         headers: { "Content-Type": "multipart/form-data" },
       });
 
