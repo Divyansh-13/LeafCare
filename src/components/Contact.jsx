@@ -18,7 +18,8 @@ const Contact = () => {
     e.preventDefault();
   
     try {
-      const response = await fetch('http://localhost:5001/send-mail', {  // Direct backend URL
+      const apiUrl = import.meta.env.VITE_NODE_API_URL || 'http://localhost:5001';
+      const response = await fetch(`${apiUrl}/send-mail`, {  // Direct backend URL
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(formData),
